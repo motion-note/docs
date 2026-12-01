@@ -23,7 +23,7 @@ fi
 # 3. 执行 Git 硬回退
 echo ""
 echo "正在执行 Git reset..."
-git reset --hard 2031d6cd47ad80ce4a61a46a09ad9da46272890c
+# git reset --hard 2031d6cd47ad80ce4a61a46a09ad9da46272890c
 
 # 检查 Git 命令是否执行成功
 if [ $? -eq 0 ]; then
